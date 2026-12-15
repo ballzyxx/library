@@ -1,0 +1,8 @@
+{
+    "servers": [
+        "https://raw.githubusercontent.com/ballzyxx/library/main/"
+    ],
+    "supportUrl": "https://github.com/tera-toolbox-mods/library/issues",
+    "name": "library",
+    "disableAutoUpdate": false
+}
